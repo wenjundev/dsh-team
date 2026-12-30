@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "团队",
+    "description": "在 DSH Web 中管理成员、会话、任务看板、工作区和代码评审。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
